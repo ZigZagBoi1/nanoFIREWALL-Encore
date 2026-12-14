@@ -1,10 +1,12 @@
 {
   "allow_deferred": false,
   "allow_missing_consensus": [
-    "githubusercontent.com"
+    "accounts.google.com",
+    "githubusercontent.com",
+    "gstatic.com"
   ],
   "asn_deferred": [],
-  "deny_fresh": 2551,
+  "deny_fresh": 2552,
   "deny_missing": [
     "1cpublishing.eu",
     "2kcoretech.online",
@@ -103,14 +105,9 @@
     "xsvc.microsoft.com"
   ],
   "deny_retained": [
-    "bilibiligame.com",
-    "edit.sonypictures.fi",
-    "mobile-service.blizzard.com",
-    "rusonyx.ru",
-    "uag01.vdi.sie.sony.com",
-    "uag02.vdi.sie.sony.com",
-    "vdi.sie.sony.com",
-    "www.sonypictures.fi"
+    "cdo-sony--sahbon.app.apj.cdo.cisco.com",
+    "classic.battle.net",
+    "nintendo.jp"
   ],
-  "generated_at": "2026-12-08T08:03:03+00:00"
+  "generated_at": "2026-12-14T20:46:54+00:00"
 }

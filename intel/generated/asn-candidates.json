@@ -9,14 +9,14 @@
           "holder": "AMAZON-02 - Amazon.com, Inc.",
           "max_groups_per_sample_ip": 1,
           "prefixes": [
-            "13.35.78.0/23"
+            "13.249.136.0/21"
           ],
           "review_status": "holder-review-required",
           "samples": [
-            "13.35.78.17",
-            "13.35.78.66",
-            "13.35.78.87",
-            "13.35.78.105"
+            "13.249.141.2",
+            "13.249.141.28",
+            "13.249.141.78",
+            "13.249.141.120"
           ],
           "shared_observation_risk": false,
           "shared_sample_ips": []
@@ -27,6 +27,23 @@
     },
     "konami": {
       "candidates": [
+        {
+          "asn": 16509,
+          "hits": 3,
+          "holder": "AMAZON-02 - Amazon.com, Inc.",
+          "max_groups_per_sample_ip": 1,
+          "prefixes": [
+            "3.168.48.0/21"
+          ],
+          "review_status": "holder-review-required",
+          "samples": [
+            "3.168.51.30",
+            "3.168.51.81",
+            "3.168.51.108"
+          ],
+          "shared_observation_risk": false,
+          "shared_sample_ips": []
+        },
         {
           "asn": 19551,
           "hits": 1,
@@ -41,25 +58,6 @@
           ],
           "shared_observation_risk": false,
           "shared_sample_ips": []
-        },
-        {
-          "asn": 16509,
-          "hits": 3,
-          "holder": "AMAZON-02 - Amazon.com, Inc.",
-          "max_groups_per_sample_ip": 2,
-          "prefixes": [
-            "3.167.32.0/21"
-          ],
-          "review_status": "shared-origin-review",
-          "samples": [
-            "3.167.37.35",
-            "3.167.37.63",
-            "3.167.37.70"
-          ],
-          "shared_observation_risk": true,
-          "shared_sample_ips": [
-            "3.167.37.63"
-          ]
         }
       ],
       "label": "Konami",
@@ -73,14 +71,13 @@
           "holder": "AMAZON-02 - Amazon.com, Inc.",
           "max_groups_per_sample_ip": 2,
           "prefixes": [
-            "13.112.0.0/14",
-            "13.158.0.0/15",
+            "13.196.0.0/15",
             "76.76.21.0/24"
           ],
           "review_status": "shared-origin-review",
           "samples": [
-            "13.114.176.160",
-            "13.159.249.119",
+            "13.196.44.65",
+            "13.196.246.77",
             "76.76.21.21"
           ],
           "shared_observation_risk": true,
@@ -100,17 +97,17 @@
           "holder": "AMAZON-AES - Amazon.com, Inc.",
           "max_groups_per_sample_ip": 1,
           "prefixes": [
-            "52.2.0.0/15",
-            "52.4.0.0/14",
+            "3.208.0.0/12",
+            "3.224.0.0/12",
             "52.200.0.0/13",
             "100.48.0.0/12"
           ],
           "review_status": "holder-review-required",
           "samples": [
-            "52.3.119.2",
-            "52.6.227.225",
+            "3.208.202.239",
+            "3.232.54.167",
             "52.200.233.198",
-            "100.62.170.162"
+            "100.63.240.165"
           ],
           "shared_observation_risk": false,
           "shared_sample_ips": []
